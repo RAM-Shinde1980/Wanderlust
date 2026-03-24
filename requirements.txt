@@ -1,0 +1,5 @@
+streamlit
+pandas
+plotly
+g4f
+nest_asyncio
